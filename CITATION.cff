@@ -1,0 +1,31 @@
+{
+  "cff-version": "1.2.0",
+  "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
+  "type": "dataset",
+  "title": "《眼科五禽齋方矩》影像轉錄初錄",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "given-names": "Chen-Yu",
+      "family-names": "Chu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "keywords": [
+    "眼科五禽齋方矩",
+    "古籍數位化",
+    "影像轉錄",
+    "diplomatic transcription",
+    "digital humanities",
+    "福田經德",
+    "日本醫學史",
+    "眼科史",
+    "眼科寫本",
+    "history of ophthalmology",
+    "Japanese medical manuscripts",
+    "Fukuda Keitoku"
+  ],
+  "url": "https://github.com/poplolioi11/gokinsai-hoku-kyoto-rb00002476",
+  "date-released": "2026-11-29"
+}
