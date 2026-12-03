@@ -1,4 +1,4 @@
-# 《眼科五禽齋方矩》影像轉錄初錄
+# 眼科五禽齋方矩(京都大學 RB00002476,1804 年序跋寫本)轉錄 / Gokinsai hōku [Gokinsai's Rules of Ophthalmology]: Transcription
 
 **v0.1.0 影像初錄・獨立校讀與人工校對待進行**
 
@@ -34,3 +34,15 @@ An ophthalmological manuscript catalogued under Fukuda Keitoku, with image-linke
 ## 底本訂正
 
 歡迎透過 Issues 提供館方影格、文字單位識別與可核對的原圖依據。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.1.0 收錄 65 幅的 AI 影像初錄，逐幅獨立覆核待完成。
+
+引用請使用 [Zenodo 版本 DOI](https://doi.org/10.5281/zenodo.24633177)。系列入口為 [全版本 DOI](https://doi.org/10.5281/zenodo.24633176)。
+
+檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/gokinsai-hoku-kyoto-rb00002476/releases/tag/v0.1.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
