@@ -1,44 +1,56 @@
 {
-  "cff-version": "1.2.0",
-  "message": "請引用實際使用的固定版本，並附館方影格和單位識別。",
-  "type": "dataset",
-  "title": "眼科五禽齋方矩(京都大學 RB00002476,1804 年序跋寫本)轉錄 / Gokinsai hōku [Gokinsai's Rules of Ophthalmology]: Transcription",
-  "version": "0.1.0",
+  "abstract": "Gokinsai hōku [Gokinsai's Rules of Ophthalmology] is held by the Fujikawa Collection of Kyoto University Library (RB00002476). Attributed in the catalogue to Fukuda (福田経徳), this two-part Japanese work concerns eye diseases and their historical management. It documents the history of ophthalmology and the transmission of medical knowledge in Japan. This AI-assisted edition covers all 69 source images with 1273 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
   "authors": [
     {
-      "given-names": "Chen-Yu",
       "family-names": "Chu",
+      "given-names": "Chen-Yu",
       "orcid": "https://orcid.org/0009-0003-9738-6914",
       "website": "https://github.com/poplolioi11"
     }
   ],
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812225",
   "keywords": [
     "醫學史",
     "History of Medicine",
     "日本醫學史",
     "History of Japanese Medicine",
-    "眼科史",
-    "History of Ophthalmology",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
     "眼科",
     "Ophthalmology",
-    "醫學圖像",
-    "Medical Illustrations",
+    "眼科史",
+    "History of Ophthalmology",
+    "眼病",
+    "Eye Diseases",
     "眼科五禽齋方矩",
     "Gokinsai hōku",
-    "RB00002476",
-    "Medical manuscripts",
-    "醫學寫本",
-    "日本醫學",
-    "Japanese medicine"
+    "RB00002476"
   ],
-  "url": "https://github.com/poplolioi11/gokinsai-hoku-kyoto-rb00002476",
-  "date-released": "2026-11-29",
-  "doi": "10.5281/zenodo.24633177",
-  "identifiers": [
+  "message": "請引用版本識別碼並附原圖位置。 Cite the version DOI and source canvas.",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24633176",
-      "description": "Zenodo series DOI for all versions"
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914",
+          "website": "https://github.com/poplolioi11"
+        }
+      ],
+      "doi": "10.5281/zenodo.24633177",
+      "title": "《眼科五禽齋方矩》影像轉錄初錄",
+      "type": "data",
+      "version": "0.1.0"
     }
-  ]
+  ],
+  "repository-code": "https://github.com/poplolioi11/gokinsai-hoku-kyoto-rb00002476",
+  "title": "眼科五禽齋方矩(京都大學 RB00002476,1804 年序跋寫本)轉錄 / Gokinsai hōku [Gokinsai's Rules of Ophthalmology]: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812225",
+  "version": "0.2.0"
 }

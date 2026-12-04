@@ -1,27 +1,34 @@
 {
-  "title": "《眼科五禽齋方矩》影像轉錄初錄",
+  "title": "眼科五禽齋方矩(京都大學 RB00002476,1804 年序跋寫本)轉錄 / Gokinsai hōku [Gokinsai's Rules of Ophthalmology]: Transcription",
   "upload_type": "dataset",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "creators": [
     {
       "name": "Chu, Chen-Yu",
       "orcid": "0009-0003-9738-6914"
     }
   ],
-  "description": "<p>京都大學館目著錄為福田經德撰的眼科寫本。資料保留序文、正文、原有小註及圖文定位，可供日本眼科史與醫籍版式研究。</p><p>An ophthalmological manuscript catalogued under Fukuda Keitoku, with image-linked transcription of the preface, main text, and notes.</p><p>京都大學富士川文庫藏和中寫本一冊，福田經德；文本序跋日期 1804 年，抄年待核。本版納入第 3–63、65–68 幅，共 65 幅，館方來源合計 69 幅。第 1–2、64、69 幅在本版範圍之外。</p><p>原答保留 1194 個文字單位、718 筆疑讀與 20 筆缺口。本版排除館藏後加標記 3 個單位。 AI 初錄、人工未校。</p><p>京都大學依其公開政策，在確認原資料的著作權保護期屆滿後才提供數位影像。本版發布該寫本的忠實文字轉錄。 原始影像僅提供館方定位連結。著作權法保護的整理者原創說明與編排採 CC BY 4.0。</p>",
+  "description": "<p>《眼科五禽齋方矩》為京都大學附屬圖書館富士川文庫藏寫本（RB00002476）。館目著錄福田經德撰，正文分上下兩卷，記載眼病與相關醫療，是研究日本眼科史與醫療知識流傳的史料。 AI 輔助覆核館方 69 幅，提供 1273 個可回圖定位的分層單元、閱讀及原貌 TXT、JSON、TEI P5 和原書標記索引。疑讀標明原位，未經專家審定。</p><p>Gokinsai hōku [Gokinsai's Rules of Ophthalmology] is held by the Fujikawa Collection of Kyoto University Library (RB00002476). Attributed in the catalogue to Fukuda (福田経徳), this two-part Japanese work concerns eye diseases and their historical management. It documents the history of ophthalmology and the transmission of medical knowledge in Japan. This AI-assisted edition covers all 69 source images with 1273 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.</p>",
   "keywords": [
-    "眼科五禽齋方矩",
-    "古籍數位化",
-    "影像轉錄",
-    "diplomatic transcription",
-    "digital humanities",
-    "福田經德",
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
+    "History of Japanese Medicine",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
+    "眼科",
+    "Ophthalmology",
     "眼科史",
-    "眼科寫本",
-    "history of ophthalmology",
-    "Japanese medical manuscripts",
-    "Fukuda Keitoku"
+    "History of Ophthalmology",
+    "眼病",
+    "Eye Diseases",
+    "眼科五禽齋方矩",
+    "Gokinsai hōku",
+    "RB00002476"
   ],
   "related_identifiers": [
     {
@@ -30,7 +37,12 @@
       "relation": "isDerivedFrom"
     },
     {
-      "identifier": "https://github.com/poplolioi11/gokinsai-hoku-kyoto-rb00002476/releases/tag/v0.1.0",
+      "identifier": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002476/manifest.json",
+      "scheme": "url",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24812225",
       "scheme": "url",
       "relation": "isIdenticalTo"
     }
